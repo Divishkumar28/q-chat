@@ -1,0 +1,14 @@
+.user-list {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: var(--space-xs);
+}
+
+.user-list::-webkit-scrollbar {
+  width: 5px;
+}
+
+.user-list::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 20px;
+}

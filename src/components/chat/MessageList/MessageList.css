@@ -1,0 +1,44 @@
+.message-list-container {
+  position: relative;
+  flex: 1;
+  overflow: hidden;
+}
+
+.message-list {
+  height: 100%;
+  overflow-y: auto;
+  padding: var(--space-lg);
+  background: var(--background-color);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  scroll-behavior: smooth;
+}
+
+.scroll-to-bottom-btn {
+  position: absolute;
+  right: var(--space-lg);
+  bottom: 90px;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: var(--radius-full);
+  background: var(--primary-color);
+  color: var(--surface-color);
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+  z-index: 10;
+}
+
+.scroll-to-bottom-btn:hover {
+  background: var(--primary-hover);
+  transform: translateY(-2px);
+}
+
+.scroll-to-bottom-btn:active {
+  transform: scale(0.95);
+}
